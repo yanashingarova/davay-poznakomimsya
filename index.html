@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+
+<!-- saved from url=(0074)https://davay-poznakomimsya.stebasla.chatgpt.site/?utm_source=chatgpt.com# -->
+<html lang="ru"><head><meta content="text/html; charset=utf-8" http-equiv="Content-Type"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="#161615" name="theme-color"/>
+<meta content="730 вопросов для знакомства с собой и друг с другом. Выбери колоду, открой любую записку." name="description"/>
+<meta content="Давай познакомимся поближе — Яна Шингарова" property="og:title"/>
+<meta content="Две игры. 730 вопросов. Для себя, любимых и друзей." property="og:description"/>
+<meta content="https://yanashingarova.github.io/davay-poznakomimsya/letters.webp" property="og:image"/>
+<title>Давай познакомимся поближе — Яна Шингарова</title>
+<link href="./chocolate-editorial.css" rel="stylesheet"/>
+<script defer="" src="./questions.js"></script><script defer="" src="./app.js"></script>
+</head>
+<body>
+<header class="masthead">
+<a aria-label="Яна Шингарова, главная" class="brand" href="#">Яна Шингарова</a>
+<nav aria-label="Игры"><a href="#self">С собой</a><a href="#together">Друг с другом</a></nav>
+</header>
+<main id="home">
+<section class="hero">
+<div class="hero-copy">
+<h1><span>Давай</span> <span>познакомимся</span> <em>поближе.</em></h1>
+<p class="standfirst">730 вопросов, которые тебе, возможно, никогда не задавали.</p>
+</div>
+<div class="hero-image"><img alt="Бумажные конверты со следами поцелуев" fetchpriority="high" src="./letters.webp"/></div>
+</section>
+<section aria-label="Выбрать игру" class="games section" id="games">
+<h2 class="section-title">Выбери игру</h2>
+<div class="game-cards">
+<a class="mode-card self-card" href="#self">
+<div class="card-info"><span class="overline">365 вопросов · 12 колод</span><h2>Знакомство с собой</h2><p>Для той, с кем ты проводишь всю свою жизнь.</p><span class="card-link">Выбрать колоду</span></div>
+</a>
+<a class="mode-card together-card" href="#together">
+<div class="card-info"><span class="overline">365 вопросов · 12 колод</span><h2>Знакомство друг с другом</h2><p>Для дружеских встреч и тихих вечеров вдвоём.</p><span class="card-link">Выбрать колоду</span></div>
+</a>
+</div>
+</section>
+<section class="letter section">
+<span class="overline">От автора</span>
+<h2>Мы знакомы.<br/><em>Но насколько?</em></h2>
+<div class="letter-text">
+<p>Мне кажется, даже о самых близких людях мы знаем удивительно мало. Мы можем помнить, какой кофе они любят, когда у них день рождения и что подарить им на Новый год. Но совершенно не знать, какие звуки возвращают их в детство, о чём они мечтают перед сном и какие моменты своей жизни хотели бы прожить ещё раз.</p>
+<p>А иногда таким удивительно незнакомым человеком оказываемся мы сами.</p>
+<p>Я собрала эти вопросы, чтобы у нас появился ещё один повод познакомиться поближе. С собой. С любимым человеком. С друзьями. С теми, кого мы, кажется, уже знаем наизусть.</p>
+<p>Вытяни записку и посмотри, куда тебя приведёт этот разговор.</p>
+<p class="signature">Яна Шингарова</p>
+</div>
+</section>
+</main>
+<main hidden="" id="game">
+<div class="game-heading section">
+<a class="back-link" href="#">Все игры</a>
+<h1 id="game-title" tabindex="-1">365 вопросов для знакомства с собой</h1>
+<p class="standfirst" id="game-subtitle">Можно играть в любом месте и в любое время!</p>
+<details class="instructions"><summary>Как играть</summary><div id="game-intro"><p>Один вопрос в день, а можно и несколько! Всё зависит от твоего желания. Выходные тоже можешь делать. Короче, никаких правил. Только 365 вопросов, а как ими распорядиться — решать только тебе! Вопросы можно пропускать, к ним можно возвращаться. Не превращай эту игру в очередной «план-капкан по знакомству с собой». Просто погрузись в состояние любопытства и начинай!</p><p>Здесь вопросы обращены к читательнице на «ты»; личная и чувственная часть отделена от вопросов для игры в компании.</p></div></details>
+</div>
+<section class="section decks-section">
+<div class="section-heading">
+<div><h2 class="section-title">Выбери колоду</h2><p class="hint">Нажми на письмо с интересной тебе темой.</p></div>
+<button class="text-button" id="favorites-btn">Сохранённые записки</button>
+</div>
+<div id="decks"></div>
+<p class="total-progress" id="game-progress">Всего открыто 8 из 365 вопросов.</p>
+<button class="text-button reset" id="reset-btn">Сбросить историю игры</button>
+</section>
+</main>
+<main hidden="" id="deck">
+<section class="section deck-page">
+<a class="back-link" href="#self" id="back-to-decks">Все колоды</a>
+<div class="deck-heading">
+<div><p class="overline" id="deck-context">Колода 3 · Знакомство с собой</p><h1 id="deck-title" tabindex="-1">Эмоции и телесные реакции</h1></div>
+<div class="deck-progress"><span id="deck-count">Открыто 1 из 31</span><div aria-hidden="true" class="progress-track"><div id="progress-fill" style="width: 3.22581%;"></div></div></div>
+</div>
+<p class="deck-warning" hidden="" id="deck-warning">Здесь есть чувствительные темы. Открывайте записки только по взаимному желанию. Любой вопрос можно оставить без ответа.</p>
+<div class="section-heading note-heading"><p class="hint">Нажми на любую записку, чтобы прочитать вопрос.</p><button class="text-button" id="random-btn">Случайная записка</button></div>
+<div aria-label="Записки" class="note-grid" id="notes"></div>
+<p class="note-legend"><span class="legend-swatch"></span> Открытая записка — к ней можно вернуться в любое время.</p>
+<a class="button secondary" href="#self" id="deck-bottom-back">Все колоды</a>
+</section>
+</main>
+<footer class="footer"><span>© Яна Шингарова</span><a href="https://taplink.cc/yanashi_books" rel="noopener" target="_blank">Мои книги и практики</a></footer>
+<dialog aria-labelledby="question-text" id="question-dialog">
+<div class="question-sheet">
+<button aria-label="Закрыть записку" class="close" id="close-question">×</button>
+<div class="paper-top"><span id="question-category">Эмоции и телесные реакции</span><span id="question-number">№ 10</span></div>
+<div class="paper-center"><p id="question-text"></p></div>
+<div class="paper-bottom"><span>Яна Шингарова</span><span>Давай познакомимся</span></div>
+</div>
+<div class="dialog-controls">
+<button aria-pressed="false" class="text-button" id="save-btn">♡ Сохранить</button>
+<button class="text-button" id="copy-btn">Копировать</button>
+<button class="button primary" id="back-to-notes">К запискам</button>
+</div>
+<p class="status" id="status" role="status"></p>
+</dialog>
+<dialog aria-labelledby="favorites-title" id="favorites-dialog">
+<div class="dialog-top"><h2 id="favorites-title">Сохранённые записки</h2><button aria-label="Закрыть" class="close" id="close-favorites">×</button></div>
+<p class="hint">Записки хранятся только в этом браузере. Твои ответы нигде не сохраняются.</p>
+<div id="favorites-list"></div>
+</dialog>
+</body></html>
